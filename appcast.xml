@@ -3,12 +3,12 @@
     <channel>
         <title>GOVD</title>
         <item>
-            <title>26.19</title>
-            <pubDate>Wed, 09 Dec 2026 09:53:04 -0600</pubDate>
-            <sparkle:version>261209001</sparkle:version>
-            <sparkle:shortVersionString>26.19</sparkle:shortVersionString>
+            <title>26.20</title>
+            <pubDate>Mon, 14 Dec 2026 13:08:30 -0600</pubDate>
+            <sparkle:version>261214001</sparkle:version>
+            <sparkle:shortVersionString>26.20</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/PenelopeApps/govd_releases/releases/download/v26.19/GOVD.26.19.dmg" length="107277591" type="application/octet-stream" sparkle:edSignature="tjNKdDje+qnifxZs9K1wAbu300rj92k49syWTGEciH/BMUYI+cFgulZ3oH7RfOVYwsbWL+IuCtsMatijlnnwAA=="/>
+            <enclosure url="https://github.com/PenelopeApps/govd_releases/releases/download/v26.20/GOVD.26.20.dmg" length="107716729" type="application/octet-stream" sparkle:edSignature="dqSktEt7I0piP05Cl7wq6bsfAzBVU4WOrPM9c1l95NaaFT0Cdm4NkgyS0TOmC+Fu1u+FWLFpicgl5KrSpdUdDA=="/>
         </item>
     </channel>
 </rss>
